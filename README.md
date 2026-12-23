@@ -4,6 +4,10 @@ A downhill BMX trick racer for the browser. Trick big, land clean, fill the mete
 
 ## Play
 
+In the browser: https://mygoodvibes24.github.io/bmx-/
+
+Or on your own computer:
+
     npm start
 
 Then open http://localhost:5173. Needs Node 18 or newer; there is nothing to install.
